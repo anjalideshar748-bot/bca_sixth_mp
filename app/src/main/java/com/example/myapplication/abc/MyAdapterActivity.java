@@ -34,6 +34,7 @@ public class MyAdapterActivity extends AppCompatActivity {
         comboBox.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
             public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
+                int pos=position;
                 int selectedPosition=position;
                 Toast.makeText(MyAdapterActivity.this,"I am at position "+selectedPosition, Toast.LENGTH_LONG).show();
             }
