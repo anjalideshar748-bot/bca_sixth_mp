@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:stretchColumns="0,1,2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TableTestActivity">
+
+    <TableRow>
+        <TextView android:text="S.No"
+            android:padding="5dp"
+            android:layout_weight="1"/>
+
+        <TextView android:text="Full Name"
+            android:padding="5dp"
+            android:layout_weight="1"/>
+        <TextView android:text="Address"
+            android:padding="5dp"
+            android:layout_weight="1"/>
+        <TextView android:text="Phone Number"
+            android:padding="5dp"
+            android:layout_weight="1"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="1"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+
+        <TextView android:text="John Maharjan"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+
+        <TextView android:text="Patan"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+
+        <TextView android:text="9736547802"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="2"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+
+        <TextView android:text="Peter Thapa"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+
+        <TextView android:text="Jhapa"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+
+        <TextView android:text="9853467302"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+    </TableRow>
+
+    <TableRow>
+        <Button android:text="Login"
+            android:layout_weight="1"
+            android:padding="15dp"/>
+
+    </TableRow>
+</TableLayout>
