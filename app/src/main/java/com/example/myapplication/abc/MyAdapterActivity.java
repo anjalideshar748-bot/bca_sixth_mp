@@ -35,6 +35,7 @@ public class MyAdapterActivity extends AppCompatActivity {
             @Override
             public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
                 int pos=position;
+                //hello
                 int selectedPosition=position;
                 Toast.makeText(MyAdapterActivity.this,"I am at position "+selectedPosition, Toast.LENGTH_LONG).show();
             }

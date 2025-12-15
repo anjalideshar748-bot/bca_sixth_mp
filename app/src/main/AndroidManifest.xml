@@ -12,7 +12,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyApplication">
         <activity
-            android:name=".abc.MyAdapterActivity"
+            android:name=".abc.DemoRecycleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".abc.grid.GridPracticeActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -21,16 +24,36 @@
             </intent-filter>
         </activity>
         <activity
+            android:name=".gridActivity"
+            android:exported="false" />
+        <activity
+            android:name=".row_list_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".MyCustomedListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".my_list_row_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".abc.MyAdapterActivity"
+            android:exported="false" /> <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.MAIN" /> -->
+        <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+        <!-- </intent-filter> -->
+        <activity
             android:name=".custom_dialogActivity"
             android:exported="false" />
         <activity
             android:name=".abc.dialogs.MyDialogActivity"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
+            android:exported="false">
 
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
+            <!-- <intent-filter> -->
+            <!-- <action android:name="android.intent.action.MAIN" /> -->
+
+
+            <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+            <!-- </intent-filter> -->
         </activity>
         <activity
             android:name=".TableTestActivity"
