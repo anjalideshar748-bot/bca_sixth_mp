@@ -76,13 +76,13 @@ public class GridPracticeActivity extends AppCompatActivity {
 
          view = LayoutInflater.from(myContext).inflate(R.layout.activity_grid_practice,parent, false);
      //   ImageView img= view.findViewById(R.id.grid_img);
-        TextView Name=view.findViewById(R.id.name);
-         TextView nickname=view.findViewById(R.id.nickname);
+    //    TextView Name=view.findViewById(R.id.name);
+     //    TextView nickname=view.findViewById(R.id.nickname);
 
          //data halne
 //         img.setImageResource(images[position]);
-         Name.setText(name[position]);
-         nickname.setText(nickName[position]);
+//         Name.setText(name[position]);
+   //      nickname.setText(nickName[position]);
          return view;
      }
  }
